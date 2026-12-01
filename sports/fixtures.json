@@ -1,18 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-01T16:28:15Z",
+  "updated_at": "2026-12-01T16:40:23Z",
   "events": [
-    {
-      "id": "2468661",
-      "sport": "badminton",
-      "name": "Guwahati Masters 2026",
-      "league": "BWF World Tour",
-      "country": "India",
-      "venue": "",
-      "date": "2026-12-01",
-      "utc": "2026-12-01T00:00:00Z",
-      "source": "TheSportsDB"
-    },
     {
       "id": "2526107",
       "sport": "basketball",
@@ -143,72 +132,6 @@
       "venue": "",
       "date": "2026-12-01",
       "utc": "2026-12-01T17:30:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2601562",
-      "sport": "handball",
-      "name": "CB Ciudad de Logroño vs RK Eurofarm Pelister",
-      "league": "EHF European League",
-      "country": "Spain",
-      "venue": "Palacio de los Deportes",
-      "date": "2026-12-01",
-      "utc": "2026-12-01T17:45:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2601555",
-      "sport": "handball",
-      "name": "RK Nexe Našice vs Hammarby IF Handboll",
-      "league": "EHF European League",
-      "country": "Croatia",
-      "venue": "",
-      "date": "2026-12-01",
-      "utc": "2026-12-01T17:45:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2553028",
-      "sport": "volleyball",
-      "name": "SVG Lüneburg vs VfB Friedrichshafen",
-      "league": "German 1. Bundesliga",
-      "country": "Germany",
-      "venue": "",
-      "date": "2026-12-01",
-      "utc": "2026-12-01T18:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2553029",
-      "sport": "volleyball",
-      "name": "Netzhoppers KW vs Baden Volleys SSC Karlsruhe",
-      "league": "German 1. Bundesliga",
-      "country": "Germany",
-      "venue": "",
-      "date": "2026-12-01",
-      "utc": "2026-12-01T18:30:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2553494",
-      "sport": "volleyball",
-      "name": "Volley Goats Mitteldeutschland vs SWD Powervolleys Düren",
-      "league": "German 1. Bundesliga",
-      "country": "Germany",
-      "venue": "",
-      "date": "2026-12-01",
-      "utc": "2026-12-01T18:30:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2601565",
-      "sport": "handball",
-      "name": "MRK Sesvete vs IK Sävehof",
-      "league": "EHF European League",
-      "country": "Croatia",
-      "venue": "",
-      "date": "2026-12-01",
-      "utc": "2026-12-01T19:45:00Z",
       "source": "TheSportsDB"
     },
     {
