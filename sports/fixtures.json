@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-02T20:35:38Z",
+  "updated_at": "2026-12-02T22:05:09Z",
   "events": [
     {
       "id": "2574718",
@@ -146,55 +146,11 @@
       "source": "TheSportsDB"
     },
     {
-      "id": "2626013",
-      "sport": "handball",
-      "name": "GOG Håndbold vs Vive Kielce",
-      "league": "EHF Champions League",
-      "country": "Denmark",
-      "venue": "Phonix Tag Arena",
-      "date": "2026-12-02",
-      "utc": "2026-12-02T17:45:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2626014",
-      "sport": "handball",
-      "name": "Veszprém KC vs MT Melsungen",
-      "league": "EHF Champions League",
-      "country": "Hungary",
-      "venue": "",
-      "date": "2026-12-02",
-      "utc": "2026-12-02T17:45:00Z",
-      "source": "TheSportsDB"
-    },
-    {
       "id": "2551476",
       "sport": "basketball",
       "name": "Derthona Basket Women vs Landerneau Bretagne Basket",
       "league": "EuroCup Women",
       "country": "Italy",
-      "venue": "",
-      "date": "2026-12-02",
-      "utc": "2026-12-02T18:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2553519",
-      "sport": "volleyball",
-      "name": "Berlin Recycling Volleys vs WWK Volleys München",
-      "league": "German 1. Bundesliga",
-      "country": "Germany",
-      "venue": "",
-      "date": "2026-12-02",
-      "utc": "2026-12-02T18:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2553031",
-      "sport": "volleyball",
-      "name": "Helios Grizzlys Giesen vs Barock Volleys MTV Ludwigsburg",
-      "league": "German 1. Bundesliga",
-      "country": "Germany",
       "venue": "",
       "date": "2026-12-02",
       "utc": "2026-12-02T18:00:00Z",
@@ -209,138 +165,6 @@
       "venue": "",
       "date": "2026-12-02",
       "utc": "2026-12-02T19:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2553032",
-      "sport": "volleyball",
-      "name": "FT 1844 Freiburg vs TV Rottenburg",
-      "league": "German 1. Bundesliga",
-      "country": "Germany",
-      "venue": "",
-      "date": "2026-12-02",
-      "utc": "2026-12-02T19:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2626015",
-      "sport": "handball",
-      "name": "Aalborg Håndbold vs Wisła Płock",
-      "league": "EHF Champions League",
-      "country": "Denmark",
-      "venue": "Gigantium",
-      "date": "2026-12-02",
-      "utc": "2026-12-02T19:45:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2475553",
-      "sport": "american-football",
-      "name": "Los Angeles Rams vs Kansas City Chiefs",
-      "league": "NFL",
-      "country": "United States",
-      "venue": "SoFi Stadium",
-      "date": "2026-12-04",
-      "utc": "2026-12-04T01:15:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2408222",
-      "sport": "motorsport",
-      "name": "Abu Dhabi Grand Prix Practice 1",
-      "league": "Formula 1",
-      "country": "United Arab Emirates",
-      "venue": "Yas Marina Circuit",
-      "date": "2026-12-04",
-      "utc": "2026-12-04T09:30:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2408223",
-      "sport": "motorsport",
-      "name": "Abu Dhabi Grand Prix Practice 2",
-      "league": "Formula 1",
-      "country": "United Arab Emirates",
-      "venue": "Yas Marina Circuit",
-      "date": "2026-12-04",
-      "utc": "2026-12-04T13:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2631127",
-      "sport": "american-football",
-      "name": "Liberty vs Jacksonville State",
-      "league": "NCAA Division 1 Football",
-      "country": "United States",
-      "venue": "Arthur L Williams Stadium",
-      "date": "2026-12-04",
-      "utc": "2026-12-04T23:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2631128",
-      "sport": "american-football",
-      "name": "Boise State vs San Diego State",
-      "league": "NCAA Division 1 Football",
-      "country": "United States",
-      "venue": "Albertsons Stadium",
-      "date": "2026-12-05",
-      "utc": "2026-12-05T01:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2631129",
-      "sport": "american-football",
-      "name": "Miami (FL) vs Wake Forest",
-      "league": "NCAA Division 1 Football",
-      "country": "United States",
-      "venue": "Hard Rock Stadium",
-      "date": "2026-12-05",
-      "utc": "2026-12-05T17:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2631130",
-      "sport": "american-football",
-      "name": "Prairie View A and M vs Alabama A and M",
-      "league": "NCAA Division 1 Football",
-      "country": "United States",
-      "venue": "Blackshear Field",
-      "date": "2026-12-05",
-      "utc": "2026-12-05T19:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2574733",
-      "sport": "baseball",
-      "name": "Charros de Jalisco vs Tomateros de Culiacán",
-      "league": "Mexican Pacific League",
-      "country": "Mexico",
-      "venue": "Estadio Panamericano de Béisbol",
-      "date": "2026-12-06",
-      "utc": "2026-12-06T00:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2574734",
-      "sport": "baseball",
-      "name": "Naranjeros de Hermosillo vs Cañeros de Los Mochis",
-      "league": "Mexican Pacific League",
-      "country": "Mexico",
-      "venue": "Estadio Sonora",
-      "date": "2026-12-06",
-      "utc": "2026-12-06T01:00:00Z",
-      "source": "TheSportsDB"
-    },
-    {
-      "id": "2574735",
-      "sport": "baseball",
-      "name": "Yaquis de Obregón vs Algodoneros de Guasave",
-      "league": "Mexican Pacific League",
-      "country": "Mexico",
-      "venue": "Estadio Yaquis",
-      "date": "2026-12-06",
-      "utc": "2026-12-06T01:10:00Z",
       "source": "TheSportsDB"
     }
   ],
