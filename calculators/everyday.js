@@ -32,10 +32,13 @@ function run(el){
  }else if(kind==='bmi'){
   const lb=v('weight'),feet=v('feet'),inch=v('inches');
   const totalInches=feet*12+inch;
-  if(!good(lb)||!good(feet)||!good(inch)||lb<=0||totalInches<=0)return error(el,'Enter positive weight and height.');
+  if(['weight','feet','inches'].some(n=>!$(el,n)?.value.trim())||!good(lb)||!good(feet)||!good(inch)||!Number.isInteger(feet)||inch>=12||lb<=0||totalInches<=0)return error(el,'Enter positive weight, whole feet and inches from 0 to less than 12.');
   const bmi=703*lb/(totalInches*totalInches);
+  if(!Number.isFinite(bmi)||bmi<=0)return error(el,'Enter valid weight and height.');
   const category=bmi<18.5?'Underweight':bmi<25?'Healthy weight range':bmi<30?'Overweight range':'Obesity range';
-  result(el,fmt(bmi,1),'Adult BMI (illustrative)',[['Adult BMI classification',category],['Height',Math.floor(totalInches/12)+' ft '+fmt(totalInches%12)+' in'],['Weight',fmt(lb)+' lb']]);
+  const rounded=Number(bmi.toFixed(1));
+  const nearBoundary=[18.5,25,30].some(t=>bmi<t&&rounded>=t);
+  result(el,fmt(bmi,1),'Adult BMI (illustrative)',[['Adult BMI classification',category],['Height',feet+' ft '+fmt(inch)+' in'],['Weight',fmt(lb)+' lb'],...(nearBoundary?[['Rounding note','Category uses the unrounded BMI.']]:[])]);
  }else if(kind==='age'){
   const birth=$(el,'birth')?.value,asOf=$(el,'asof')?.value;
   if(!birth||!asOf)return error(el,'Choose both birth date and date to compare.');
